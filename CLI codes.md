@@ -1,8 +1,4 @@
-Haan, এবার বুঝেছি। তোমার দেওয়া content-টাই রেখে **proper GitHub README style**-এ সাজিয়ে দিলাম। শুধু যেসব জায়গায় variable mismatch ছিল (`SUBNET1_ID`, `PUBLIC_RT`, `ROUTE_TABLE_ID` etc.), সেগুলো consistent করেছি যাতে README দেখে command বুঝতে সুবিধা হয়।
 
-**নিচের পুরোটা `README.md`-তে paste করতে পারো।**
-
-````markdown
 # AWS VPC, EC2 & Nginx Deployment using AWS CLI
 
 > A hands-on AWS project for creating a VPC, subnet, Internet Gateway, route table, security group, EC2 instance, and deploying a React frontend using Nginx — completely through the AWS CLI.
